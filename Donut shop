@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang='uk'>
+<head>
+    <meta charset='UTF-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Магазин пончиків</title>
+</head>
+<style>
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: "Arial";
+    background: #C4A484;
+}
+
+h1 {
+    color: #7B3F00;
+    font-size: 43px;
+}
+img {
+    width: 300px;
+    height: 300px;
+    border-radius: 70%;
+    box-shadow: 0 5px 20px 14px rgba(255, 183, 197, 1);
+}
+</style>
+<body>
+    <h1>Світ пончиків</h1>
+    <img src = "/uploads/2023/02/donut.png">
+</body>
+</html>
